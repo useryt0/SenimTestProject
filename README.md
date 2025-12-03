@@ -4,15 +4,18 @@
 
 ## Как запустить проект используя Docker compose:
 1. В терминале в главной директории проекта запустите:
-docker compose build && docker compose up -d
+   
+`docker compose build && docker compose up -d`
 
-2. Запустите миграции:
-docker compose exec web python manage.py makemigrations && docker compose exec web python manage.py migrate
+3. Запустите миграции:
+   
+`docker compose exec web python manage.py makemigrations && docker compose exec web python manage.py migrate`
 
-3. Создайте администратора вручную
-docker compose exec web python manage.py createsuperuser
+4. Создайте администратора вручную
+   
+`docker compose exec web python manage.py createsuperuser`
 
-4. После запуска и создания администратора, API будут доступны на localhost:8000/playground
+5. После запуска и создания администратора, API будут доступны на localhost:8000/playground
 
 ## Описание
 Аутентификация основана на стандартной Django модели User. Разделение на роли происходит также на основе стандартных полей is_staff (сотрудник) и is_superuser (администратор)
